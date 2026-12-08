@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Other Resources — RS Chahar Logistics</title>
+  <meta name="description" content="Time zones, currency, ports, Indian customs links, and a container volume calculator from RS Chahar Logistics.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brandbar">
+        <a class="logo" href="index.html">
+          <svg viewBox="0 0 72 72" aria-hidden="true">
+            <circle cx="36" cy="36" r="34" fill="#12315f"/>
+            <circle cx="36" cy="36" r="28" fill="#1a73e8"/>
+            <path d="M14 42c8-11 13-5 22-5s12-9 22-2" fill="none" stroke="#fff" stroke-width="3"/>
+            <text x="36" y="34" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#fff">RSC</text>
+          </svg>
+          <span><small>Freight &amp; supply chain</small></span>
+        </a>
+        <p class="wordmark">RS Chahar Logistics</p>
+      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="main-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Our Services</a>
+        <a href="commodities.html">Commodities</a>
+        <a href="associates.html">Associates</a>
+        <a class="is-current" href="resources.html" aria-current="page">Other Resources</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </header>
+
+    <div class="page-hero">
+      <h1>Other Resources</h1>
+      <p>Public references our customers use while a shipment is being planned.</p>
+    </div>
+
+    <section class="section">
+      <div class="link-grid">
+        <article class="resource" id="time">
+          <h3>World time zones</h3>
+          <p>Check local time at origin and destination before you agree a cut-off.</p>
+          <p><a href="https://www.timeanddate.com/worldclock/" target="_blank" rel="noopener noreferrer">Open world clock</a></p>
+        </article>
+        <article class="resource" id="currency">
+          <h3>Currency rates</h3>
+          <p>A live converter for freight invoices raised in another currency.</p>
+          <p><a href="https://www.xe.com/currencyconverter/" target="_blank" rel="noopener noreferrer">Open currency converter</a></p>
+        </article>
+        <article class="resource" id="ports">
+          <h3>World ports</h3>
+          <p>Look up port names and locations when a booking shows an unfamiliar code.</p>
+          <p><a href="https://www.searates.com/maritime/" target="_blank" rel="noopener noreferrer">Open port reference</a></p>
+        </article>
+        <article class="resource" id="customs">
+          <h3>Indian customs</h3>
+          <p>Central Board of Indirect Taxes and Customs, and the ICEGATE filing portal.</p>
+          <p><a href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer">CBIC</a> · <a href="https://www.icegate.gov.in/" target="_blank" rel="noopener noreferrer">ICEGATE</a></p>
+        </article>
+        <article class="resource" id="dgft">
+          <h3>Foreign trade policy</h3>
+          <p>Directorate General of Foreign Trade for policy and licensing questions.</p>
+          <p><a href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer">Open DGFT</a></p>
+        </article>
+        <article class="resource" id="air">
+          <h3>Air cargo gateways</h3>
+          <p>Airport Authority of India for the airports that handle cargo.</p>
+          <p><a href="https://www.aai.aero/en" target="_blank" rel="noopener noreferrer">Open AAI</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="containers">
+      <h2>Typical container sizes</h2>
+      <p class="muted">These are common external sizes. Internal space and payload change by operator and by the container’s tare weight. Confirm the box before you load.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Typical outside size</th>
+              <th>Often used for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>20' dry</td>
+              <td>6.06 × 2.44 × 2.59 m</td>
+              <td>Dense cargo such as metals, tiles, and bagged goods</td>
+            </tr>
+            <tr>
+              <td>40' dry</td>
+              <td>12.19 × 2.44 × 2.59 m</td>
+              <td>Volume cargo that cubes out before it weighs out</td>
+            </tr>
+            <tr>
+              <td>40' high cube</td>
+              <td>12.19 × 2.44 × 2.90 m</td>
+              <td>Light, bulky cartons and garments</td>
+            </tr>
+            <tr>
+              <td>20' tank</td>
+              <td>About 6.06 m long, capacity set by the tank</td>
+              <td>Accepted liquids, with the right product code</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Volume calculator</h2>
+      <p class="muted">Enter metres. Cubic metres = length × width × height × number of pieces.</p>
+      <form class="cbm-form">
+        <label>Length (m)<input name="length" type="number" min="0" step="0.001" required></label>
+        <label>Width (m)<input name="width" type="number" min="0" step="0.001" required></label>
+        <label>Height (m)<input name="height" type="number" min="0" step="0.001" required></label>
+        <label>Quantity<input name="qty" type="number" min="1" step="1" value="1" required></label>
+        <button type="submit">Calculate CBM</button>
+        <p class="cbm-result" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 RS Chahar Logistics. All rights reserved.</p>
+      <p>Ocean freight, customs support, transport, and warehousing.</p>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
